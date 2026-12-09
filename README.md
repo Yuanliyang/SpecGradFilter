@@ -9,6 +9,37 @@ Liyang Yuan, Yibo Yang, Dandan Guo, Peter Richtarik, and Zhouchen Lin
 
 SpecGradFilter mitigates client drift in federated learning by suppressing low-frequency components of selected layer gradients. This repository supports FedAvg and SCAFFOLD, with FFT-based filtering and spatial-domain filtering variants.
 
+## Main Results
+
+Test accuracy (%) on CIFAR-10 and CIFAR-100 under Dirichlet non-IID
+partitioning with α = 0.1. Results are reported as mean ± standard
+deviation over three runs with different random seeds.
+
+### CIFAR-10 (α = 0.1)
+
+| Method | ResNet20 | ResNet18 | WRN | DenseNet121 | ViT |
+|---|---:|---:|---:|---:|---:|
+| FedAvg | 58.40 ± 1.30 | 71.15 ± 0.19 | 56.97 ± 0.28 | 65.94 ± 2.79 | 43.16 ± 0.16 |
+| + SpecGradFilter | **78.05 ± 1.88** | **76.00 ± 0.18** | **76.54 ± 0.66** | **82.27 ± 3.72** | **45.78 ± 0.88** |
+| SCAFFOLD | 57.70 ± 0.18 | 73.43 ± 0.54 | 53.41 ± 1.44 | 66.43 ± 4.33 | 40.96 ± 0.45 |
+| + SpecGradFilter | **79.30 ± 0.31** | **78.03 ± 0.20** | **78.17 ± 0.44** | **86.62 ± 0.91** | **43.20 ± 0.50** |
+
+### CIFAR-100 (α = 0.1)
+
+| Method | ResNet20 | ResNet18 | WRN | DenseNet121 | ViT |
+|---|---:|---:|---:|---:|---:|
+| FedAvg | 28.88 ± 0.42 | 38.15 ± 0.10 | 29.59 ± 1.34 | 34.69 ± 0.21 | 23.18 ± 0.10 |
+| + SpecGradFilter | **40.16 ± 0.64** | **44.44 ± 0.06** | **50.45 ± 0.70** | **52.83 ± 1.10** | **24.52 ± 0.71** |
+| SCAFFOLD | 28.49 ± 0.71 | 43.43 ± 0.02 | 28.95 ± 0.61 | 39.84 ± 0.11 | 22.55 ± 0.49 |
+| + SpecGradFilter | **46.81 ± 0.08** | **49.09 ± 0.33** | **57.52 ± 1.05** | **64.90 ± 1.22** | **24.23 ± 0.21** |
+
+SpecGradFilter consistently improves both FedAvg and SCAFFOLD
+across all five backbones and both datasets.
+
+For comprehensive experimental results, please refer to our
+[paper](https://doi.org/10.1109/TPAMI.2026.3747377).
+
+
 ## Installation
 
 Tested with Python 3.12.4, PyTorch 2.2.0,
