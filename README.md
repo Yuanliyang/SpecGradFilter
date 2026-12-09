@@ -11,13 +11,11 @@ SpecGradFilter mitigates client drift in federated learning by suppressing low-f
 
 ## Main Results
 
-Test accuracy (%) on CIFAR-10 and CIFAR-100 under Dirichlet non-IID
-partitioning with α = 0.1. Results are reported as mean ± standard
-deviation over three runs with different random seeds.
+Test accuracy (%) on CIFAR-10 and CIFAR-100 under Dirichlet non-IID partitioning with α = 0.1. For CNN backbones, SpecGradFilter is applied to the weight gradients of all convolutional layers, whereas for ViT, it is applied exclusively to the patch embedding layer. Results are reported as mean ± standard deviation over three runs with different random seeds.
 
 ### CIFAR-10 (α = 0.1)
 
-| Method | ResNet20 | ResNet18 | WRN | DenseNet121 | ViT |
+| Method | ResNet20 | ResNet18 | WideResNet56-2 | DenseNet121 | ViT |
 |---|---:|---:|---:|---:|---:|
 | FedAvg | 58.40 ± 1.30 | 71.15 ± 0.19 | 56.97 ± 0.28 | 65.94 ± 2.79 | 43.16 ± 0.16 |
 | + SpecGradFilter | **78.05 ± 1.88** | **76.00 ± 0.18** | **76.54 ± 0.66** | **82.27 ± 3.72** | **45.78 ± 0.88** |
@@ -26,7 +24,7 @@ deviation over three runs with different random seeds.
 
 ### CIFAR-100 (α = 0.1)
 
-| Method | ResNet20 | ResNet18 | WRN | DenseNet121 | ViT |
+| Method | ResNet20 | ResNet18 | WideResNet56-2 | DenseNet121 | ViT |
 |---|---:|---:|---:|---:|---:|
 | FedAvg | 28.88 ± 0.42 | 38.15 ± 0.10 | 29.59 ± 1.34 | 34.69 ± 0.21 | 23.18 ± 0.10 |
 | + SpecGradFilter | **40.16 ± 0.64** | **44.44 ± 0.06** | **50.45 ± 0.70** | **52.83 ± 1.10** | **24.52 ± 0.71** |
