@@ -98,7 +98,8 @@ python train.py --non-iid --dataset CIFAR10 --model ResNet20 \
     --method SCAFFOLD --optimizer sgd
 ```
 
-Use `--method FedAvg` for FedAvg experiments, `--iid` for IID data, or `--cuda -1` for CPU execution. For a quick smoke test, append `--comm-rounds 1 --local-epochs 1`.
+Use `--method FedAvg` for FedAvg experiments, `--iid` for IID data, or `--cuda -1` for CPU execution. For a quick smoke test, append `--comm-rounds 1 --local-epochs 1`. For CNN backbones, use `--filter-scope conv`.
+For ViT, use `--model ViT --filter-scope patch_embed`.
 
 ## Main Arguments
 
