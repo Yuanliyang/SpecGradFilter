@@ -9,6 +9,16 @@ Liyang Yuan, Yibo Yang, Dandan Guo, Peter Richtarik, and Zhouchen Lin
 
 SpecGradFilter mitigates client drift in federated learning by suppressing low-frequency components of selected layer gradients. This repository supports FedAvg and SCAFFOLD, with FFT-based filtering and spatial-domain filtering variants.
 
+## Overview
+
+<p align="center">
+  <img src="overview.png" width="95%" alt="SpecGradFilter Framework">
+</p>
+
+<p align="center">
+  <em>Overview of the proposed SpecGradFilter framework.</em>
+</p>
+
 ## Main Results
 
 Test accuracy (%) on CIFAR-10 and CIFAR-100 under Dirichlet non-IID partitioning with α = 0.1. For CNN backbones, SpecGradFilter is applied to the weight gradients of all convolutional layers, whereas for ViT, it is applied exclusively to the patch embedding layer. Results are reported as mean ± standard deviation over three runs with different random seeds.
