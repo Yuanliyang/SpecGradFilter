@@ -23,9 +23,11 @@ For ViT experiments, additionally install `timm`:
 pip install timm==1.0.19
 ```
 
+```bash
 git clone https://github.com/Yuanliyang/SpecGradFilter.git
 cd SpecGradFilter
 pip install -r requirements.txt
+```
 
 ## Datasets and Models
 
