@@ -11,22 +11,19 @@ SpecGradFilter mitigates client drift in federated learning by suppressing low-f
 
 ## Installation
 
-Tested with Python 3.12.4, PyTorch 2.2.0, CUDA 12.1, and torchvision 0.17.0.
-
-```bash
-pip install -r requirements.txt
-```
-
-For ViT experiments, additionally install `timm`:
-
-```bash
-pip install timm==1.0.19
-```
+Tested with Python 3.12.4, PyTorch 2.2.0,
+CUDA 12.1, and torchvision 0.17.0.
 
 ```bash
 git clone https://github.com/Yuanliyang/SpecGradFilter.git
 cd SpecGradFilter
 pip install -r requirements.txt
+```
+
+For ViT experiments:
+
+```bash
+pip install timm==1.0.19
 ```
 
 ## Datasets and Models
