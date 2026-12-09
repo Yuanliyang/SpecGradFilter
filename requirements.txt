@@ -1,0 +1,6 @@
+# Versions used for local validation. Choose the CUDA build of PyTorch for your machine.
+torch==2.2.0
+torchvision==0.17.0
+numpy==1.26.4
+Pillow==10.3.0
+# Optional, only for --model ViT: timm==1.0.19
