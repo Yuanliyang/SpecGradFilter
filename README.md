@@ -23,6 +23,10 @@ For ViT experiments, additionally install `timm`:
 pip install timm==1.0.19
 ```
 
+git clone https://github.com/Yuanliyang/SpecGradFilter.git
+cd SpecGradFilter
+pip install -r requirements.txt
+
 ## Datasets and Models
 
 CIFAR-10 and CIFAR-100 are downloaded automatically. Tiny ImageNet must be placed under `Data/Raw/tiny-imagenet-200/` with `train_list.txt` and `val_list.txt`, each containing relative image paths and integer class labels.
